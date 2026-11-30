@@ -1,6 +1,17 @@
 .env
 __pycache__/
+<<<<<<< HEAD
 *.log
 /data/
 *.parquet
 .venv/
+=======
+<<<<<<< HEAD
+*.log
+/data/
+*.parquet
+=======
+/data/raw/
+*.log
+>>>>>>> 5ce063f45bf4c387c4a471fc6550b52602455fa0
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e

@@ -8,10 +8,17 @@ Exercice fil rouge du cours de "Mise en production de projets de data science" (
 
 ## Utilisation
 
+<<<<<<< HEAD
 Créer l'environnement virtuel à partir du `pyproject.toml` et du `uv.lock` avec [`uv`](https://docs.astral.sh/uv/):
 
 ```bash
 uv sync
+=======
+Installer les _packages_ nécessaires à partir du fichier `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
 ```
 
 Pour pouvoir utiliser ce projet, il
@@ -25,7 +32,11 @@ JETON_API="####" #renseigner la valeur pertinente
 Lancer ensuite la chaîne de traitement:
 
 ```bash
+<<<<<<< HEAD
 uv run main.py
+=======
+python main.py
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
 ```
 
 ## Sources utilisées

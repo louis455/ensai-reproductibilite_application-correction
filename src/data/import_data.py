@@ -3,8 +3,18 @@ Data retrieval functions
 """
 
 import logging
+<<<<<<< HEAD
 
 import duckdb
+=======
+<<<<<<< HEAD
+
+import duckdb
+=======
+from pathlib import Path
+
+>>>>>>> 5ce063f45bf4c387c4a471fc6550b52602455fa0
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
 import geopandas as gpd
 import pandas as pd
 import requests
@@ -12,6 +22,20 @@ import requests
 logger = logging.getLogger(__name__)
 
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+def download_sources(url_fichier: str, cible: Path) -> None:
+    """Download url_fichier and write it to cible"""
+    r = requests.get(url_fichier, timeout=120)
+    r.raise_for_status()
+    with open(cible, "wb") as f:
+        f.write(r.content)
+
+
+>>>>>>> 5ce063f45bf4c387c4a471fc6550b52602455fa0
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
 def get_melodi_indicator(
     code: str,
     value_name: str,
@@ -51,8 +75,33 @@ def get_melodi_indicator(
     )
 
 
+<<<<<<< HEAD
 def add_filosofi_carreaux(
     dvf: gpd.GeoDataFrame, connection: duckdb.DuckDBPyConnection, url_filosofi: str
+=======
+<<<<<<< HEAD
+def add_filosofi_carreaux(
+    dvf: gpd.GeoDataFrame, connection: duckdb.DuckDBPyConnection, url_filosofi: str
+=======
+def download_missing_sources(sources: dict[str, str], data_location: Path) -> None:
+    """Download each source file that is not already in data_location"""
+    data_location.mkdir(parents=True, exist_ok=True)
+
+    for nom_fichier, url_source in sources.items():
+        chemin = data_location / nom_fichier
+        if chemin.exists():
+            taille = chemin.stat().st_size / 1e6
+            logger.info(f"{nom_fichier} déjà présent ({taille:.0f} Mo)")
+        else:
+            logger.info(f"Téléchargement de {nom_fichier} ...")
+            download_sources(url_source, chemin)
+            logger.info(f"  -> {chemin.stat().st_size / 1e6:.0f} Mo")
+
+
+def add_filosofi_carreaux(
+    dvf: gpd.GeoDataFrame, chemin_filosofi: Path
+>>>>>>> 5ce063f45bf4c387c4a471fc6550b52602455fa0
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
 ) -> gpd.GeoDataFrame:
     """Attach to each transaction the Filosofi 200m cell it falls into"""
     filo_cols = [
@@ -67,6 +116,10 @@ def add_filosofi_carreaux(
         "men_surf",
         "geometry",
     ]
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
     # The GeoParquet bbox column (EPSG:3035) lets us read only the cells that
     # overlap the transactions instead of the whole of France
     xmin, ymin, xmax, ymax = dvf.to_crs("EPSG:3035").total_bounds
@@ -82,6 +135,12 @@ def add_filosofi_carreaux(
         geometry=gpd.GeoSeries.from_wkb(filo["geometry"].apply(bytes)),
         crs="EPSG:3035",
     )
+<<<<<<< HEAD
+=======
+=======
+    filo = gpd.read_parquet(chemin_filosofi, columns=filo_cols)
+>>>>>>> 5ce063f45bf4c387c4a471fc6550b52602455fa0
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
     filo = filo.rename(
         columns={
             "men": "nbre_menages",
