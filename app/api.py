@@ -30,12 +30,20 @@ unknown_types = sio.get_untrusted_types(file="model.skops")
 model = sio.load("model.skops", trusted=unknown_types)
 
 app = FastAPI(
+<<<<<<< HEAD
     title="Démonstration du modèle de prix au m² en petite couronne",
     description=(
         "<b>Estimation du prix au m² des logements</b> à Paris et dans les "
         "départements 92, 93 et 94, à partir des transactions DVF enrichies "
         "par des données socio-économiques Filosofi 🏠<br>"
         "Une version par API pour faciliter la réutilisation du modèle 🚀"
+=======
+    title="Prix au m² en petite couronne",
+    description=(
+        "Estimation du prix au m² des logements à Paris et dans les départements "
+        "92, 93 et 94, à partir des transactions DVF enrichies par des données "
+        "socio-économiques Filosofi."
+>>>>>>> 1290b6a9da81394f4953c1987a69fb1edf7a86ec
     ),
 )
 

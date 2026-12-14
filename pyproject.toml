@@ -6,7 +6,22 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "duckdb>=2.0.0",
+<<<<<<< HEAD
     "fastapi>=0.162.0",
+=======
+<<<<<<< HEAD
+    "fastapi>=0.162.0",
+=======
+<<<<<<< HEAD
+    "fastapi>=0.162.0",
+=======
+<<<<<<< HEAD
+    "fastapi>=0.162.0",
+=======
+>>>>>>> bb21623c0ff7a2635d8474a0680b1468a7cc7904
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
+>>>>>>> 1290b6a9da81394f4953c1987a69fb1edf7a86ec
     "geopandas>=1.2.0",
     "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
@@ -16,9 +31,31 @@ dependencies = [
     "requests>=2.34.2",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+<<<<<<< HEAD
     "skops>=0.16.0",
     "skore>=0.28.0",
     "uvicorn>=0.54.0",
+=======
+<<<<<<< HEAD
+    "skops>=0.16.0",
+    "skore>=0.28.0",
+    "uvicorn>=0.54.0",
+=======
+<<<<<<< HEAD
+    "skops>=0.16.0",
+    "skore>=0.28.0",
+    "uvicorn>=0.54.0",
+=======
+<<<<<<< HEAD
+    "skops>=0.16.0",
+    "skore>=0.28.0",
+    "uvicorn>=0.54.0",
+=======
+    "skore>=0.28.0",
+>>>>>>> bb21623c0ff7a2635d8474a0680b1468a7cc7904
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
+>>>>>>> 1290b6a9da81394f4953c1987a69fb1edf7a86ec
 ]
 
 [dependency-groups]
