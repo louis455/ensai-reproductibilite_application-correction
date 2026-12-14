@@ -32,7 +32,19 @@ jobs:
       - name: Test that code runs smoothly
         env:
           JETON_API: ${{ secrets.JETON_API }}
+<<<<<<< HEAD
         run: uv run train.py
+=======
+<<<<<<< HEAD
+        run: uv run train.py
+=======
+<<<<<<< HEAD
+        run: uv run train.py
+=======
+        run: uv run main.py
+>>>>>>> bb21623c0ff7a2635d8474a0680b1468a7cc7904
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
 
       - name: Upload recording.log artifact
         uses: actions/upload-artifact@v4

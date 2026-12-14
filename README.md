@@ -8,10 +8,53 @@ Exercice fil rouge du cours de "Mise en production de projets de data science" (
 
 ## Utilisation
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 609fe448b8a99428396837b687f47e45eb680546
+>>>>>>> 75f3025f7c184b79e399be2052f32f9f09a0e8be
+>>>>>>> f822a206ce12b60d7c57ef62f23a7f074087b970
+>>>>>>> bb21623c0ff7a2635d8474a0680b1468a7cc7904
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
 Créer l'environnement virtuel à partir du `pyproject.toml` et du `uv.lock` avec [`uv`](https://docs.astral.sh/uv/):
 
 ```bash
 uv sync
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+Installer les _packages_ nécessaires à partir du fichier `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
+>>>>>>> 609fe448b8a99428396837b687f47e45eb680546
+>>>>>>> 75f3025f7c184b79e399be2052f32f9f09a0e8be
+>>>>>>> f822a206ce12b60d7c57ef62f23a7f074087b970
+>>>>>>> bb21623c0ff7a2635d8474a0680b1468a7cc7904
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
 ```
 
 Pour pouvoir utiliser ce projet, il
@@ -22,6 +65,13 @@ ayant la structure suivante:
 JETON_API="####" #renseigner la valeur pertinente
 ```
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
 Lancer ensuite l'entraînement du modèle, qui sauvegarde le modèle dans `model.skops`:
 
 ```bash
@@ -45,6 +95,10 @@ curl -G "http://127.0.0.1:8000/predict" \
   --data-urlencode "adresse=12 rue de Paris 93100 Montreuil" \
   --data-urlencode "type_local=Appartement" \
   -d surface=65 -d nombre_pieces=3
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
 ```
 
 ### Avec Docker
@@ -59,6 +113,7 @@ docker run -p 8000:8000 application
 Au démarrage, le conteneur entraîne d'abord le modèle (`train.py`), puis lance
 l'API sur le port 8000 (écoute sur l'adresse `0.0.0.0`).
 
+<<<<<<< HEAD
 ### Sur Kubernetes
 
 Le dossier `deployment/` contient les manifestes Kubernetes de l'API. Le jeton
@@ -72,6 +127,19 @@ kubectl apply -f deployment/
 L'API est alors accessible à l'URL indiquée dans `deployment/ingress.yaml`
 (remplacer `<APP_NAME>` et `<DOCKERHUB_USERNAME>` par les vôtres).
 
+=======
+=======
+=======
+Lancer ensuite la chaîne de traitement:
+
+```bash
+<<<<<<< HEAD
+uv run main.py
+>>>>>>> bb21623c0ff7a2635d8474a0680b1468a7cc7904
+```
+
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
 ## Contribuer
 
 Avant chaque _commit_, un _hook_ `pre-commit` vérifie le code avec `ruff`
@@ -79,6 +147,30 @@ Avant chaque _commit_, un _hook_ `pre-commit` vérifie le code avec `ruff`
 
 ```bash
 uvx pre-commit install
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+<<<<<<< HEAD
+uv run main.py
+=======
+<<<<<<< HEAD
+uv run main.py
+=======
+<<<<<<< HEAD
+uv run main.py
+=======
+python main.py
+>>>>>>> 498a0fd3df19f98e43e36abaa293966714fe9f4e
+>>>>>>> 609fe448b8a99428396837b687f47e45eb680546
+>>>>>>> 75f3025f7c184b79e399be2052f32f9f09a0e8be
+>>>>>>> f822a206ce12b60d7c57ef62f23a7f074087b970
+>>>>>>> bb21623c0ff7a2635d8474a0680b1468a7cc7904
+>>>>>>> 85c0b00f439f19549768e04ee0916ab4c8894013
+>>>>>>> d78e9698ea9cff49453611cd64e8260ea6a44a50
 ```
 
 ## Sources utilisées
